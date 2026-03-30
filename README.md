@@ -1,6 +1,6 @@
 # TURN Monitor
 
-A Go tool for monitoring and analyzing WebRTC connection performance over a TURN server.
+A Go tool built with Pion WebRTC for monitoring and analyzing WebRTC connection performance over a TURN server.
 
 ## Description
 
@@ -145,8 +145,7 @@ The program displays statistics in real-time:
 
 ## Limitations
 
-- Simulates minimal audio stream (null data)
-- Tests connection with Opus audio configuration
+- Simulates minimal audio and video stream (null data)
 - Statistics displayed every 5 seconds
 - No data persistence (real-time logs only)
 
@@ -158,8 +157,8 @@ The program displays statistics in real-time:
 
 ## Author
 
-TURN server monitoring project
+Damien Fétis
 
 ## License
 
-To be specified according to your needs
+This project is licensed under the Apache-2.0 License - see the [LICENSE](LICENSE) file for details.
