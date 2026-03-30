@@ -1,0 +1,15 @@
+global:
+  scrape_interval: 5s
+
+scrape_configs:
+  - job_name: 'turn-monitor'
+    # Use DNS Service Discovery to find all instances of the 'app' service
+    dns_sd_configs:
+      - names:
+          - 'app'
+        type: 'A'
+        port: 2112
+    # Fallback/Alternative: If you define separate services (app-1, app-2), 
+    # you can list them manually here:
+    # static_configs:
+    #   - targets: ['app-1:2112', 'app-2:2112']

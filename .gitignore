@@ -1,0 +1,8 @@
+# Binaries
+turn-monitor
+
+# Environment variables
+.env
+
+# Docker
+.docker/
