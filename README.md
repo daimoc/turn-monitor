@@ -19,6 +19,10 @@ This program establishes a point-to-point WebRTC connection forced through a TUR
 - Docker & Docker Compose (for the monitoring stack)
 - Go dependencies installed
 
+## Architecture
+
+![Architecture diagram](./docs/architecture.svg)
+
 ## Installation
 
 ```bash
